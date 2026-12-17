@@ -17,14 +17,14 @@ HFSS solves the array once. After that, each beam direction is just new port pha
 | ±15° | ±13° | 8.9 dBi |
 | ±30° | ±26° | 8.1 dBi |
 
-[PLOT1]
+[Steering](steering.png)
 
 The textbook phase formula falls short at wide angles. Each patch radiates most strongly straight up, which drags the beam back toward broadside.
 
 ## Letting the optimizer fix it
 I gave Optuna control of all four amplitudes and phases and asked for a beam at +20° with low sidelobes. It landed at **exactly 20.0°** with 8.4 dBi and -12.5 dB sidelobes. The textbook phases peaked closer to 18°.
 
-[PLOT2]
+[Optimized](optimized.png)
 
 ## What I took away
 - An element that works alone won't necessarily work in an array. Plan to retune.
