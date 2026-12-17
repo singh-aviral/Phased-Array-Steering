@@ -1,0 +1,13 @@
+# Talks to Ansys HFSS (needs AEDT installed, Student Version works)
+pyaedt>=1.0
+
+# Number crunching and data handling
+numpy
+scipy
+pandas
+
+# Tunes the array match and the beam weights
+optuna
+
+# Plots the beam patterns
+matplotlib
